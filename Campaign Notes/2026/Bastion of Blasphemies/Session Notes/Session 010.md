@@ -15,3 +15,4 @@ game_date: 4726-09-02
 - Left4Dead ass horde
 - Ghost Butler Birds on the top level
 	- Wary of Lady Alisendra wrath
+	- Could have been cursed to be transformed into these forms
