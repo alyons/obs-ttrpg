@@ -20,4 +20,6 @@ game_date: 4726-09-02
 - We decide to leave the entrance hall and explore more of the courtyard
 - We find a stair case to the east leading up to the castle walls
 - We end up fighting Nightgaunts
-	- One grabs me and tries to drag me over the edge
+	- One grabs me and drags me into the air
+	- Bane and Rasmus fight off the one holding me in the air
+	- 
