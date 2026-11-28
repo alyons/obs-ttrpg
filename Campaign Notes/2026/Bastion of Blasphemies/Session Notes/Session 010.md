@@ -16,3 +16,7 @@ game_date: 4726-09-02
 - Ghost Butler Birds on the top level
 	- Wary of Lady Alisendra wrath
 	- Could have been cursed to be transformed into these forms
+- Jagr finds some Celestial Goggles
+- We decide to leave the entrance hall and explore more of the courtyard
+- We find a stair case to the east leading up to the castle walls
+- 
