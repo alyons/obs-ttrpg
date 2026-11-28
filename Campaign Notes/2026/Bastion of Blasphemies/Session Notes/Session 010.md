@@ -7,3 +7,9 @@ date:
   - 2026-11-27
 game_date: 4726-09-02
 ---
+## Session Summary
+## Recap of Last Session
+## Log
+### ### Thursday September 3rd, 4726
+- We engage the zombie horde to see if we can make it through them
+- Left4Dead ass horde
