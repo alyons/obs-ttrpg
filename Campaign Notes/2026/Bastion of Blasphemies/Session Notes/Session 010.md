@@ -19,4 +19,5 @@ game_date: 4726-09-02
 - Jagr finds some Celestial Goggles
 - We decide to leave the entrance hall and explore more of the courtyard
 - We find a stair case to the east leading up to the castle walls
-- 
+- We end up fighting Nightgaunts
+	- One grabs me and tries to drag me over the edge
