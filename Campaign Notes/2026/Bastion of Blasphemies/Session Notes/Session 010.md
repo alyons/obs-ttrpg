@@ -13,3 +13,5 @@ game_date: 4726-09-02
 ### ### Thursday September 3rd, 4726
 - We engage the zombie horde to see if we can make it through them
 - Left4Dead ass horde
+- Ghost Butler Birds on the top level
+	- Wary of Lady Alisendra wrath
