@@ -12,3 +12,4 @@
 	-  Mariner's Splint - Extract Rune
 	- +1 Ghost Touch Longsword - Extract Runes
 	- Cold Iron Longsword <- Put runes in from +1 Ghost Touch Longsword
+- We begin to explore the castle's (ramparts)
