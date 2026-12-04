@@ -8,5 +8,5 @@
 - Some light healing post battle
 - Jagr finds some items among the refuse of the nests for the monsters
 - We return to town to drop off some items with Ilana
-	- We leave the +1 Shortbow and Mariner's Splint with her for her to extract the runes
-	- 
+	- +1 Shortbow - Extract Rune
+	-  Mariner's S
