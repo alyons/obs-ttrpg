@@ -9,4 +9,6 @@
 - Jagr finds some items among the refuse of the nests for the monsters
 - We return to town to drop off some items with Ilana
 	- +1 Shortbow - Extract Rune
-	-  Mariner's S
+	-  Mariner's Splint - Extract Rune
+	- +1 Ghost Touch Longsword - Extract Runes
+	- Cold Iron Longsword <- Put runes in from +1 Ghost Touch Longsword
