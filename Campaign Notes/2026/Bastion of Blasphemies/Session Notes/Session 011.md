@@ -17,3 +17,8 @@
 	- Spooky armored skeleton on north-eastern
 	- Vines seemed to be alive and slightly sentient
 	- Dmitri "casts" fireball (Necklace of Fireball: 1 6d6 fire, 1 4d6 fire)
+	- Armored Skeleton was source of curse
+		- Watchman for the wall
+		- When the curse took root, the vines engulfed him and killed him
+		- The lingering fear and pain was what drove the area to have the cursed vines
+		- Has +1 Full Plate, we will come back to get it later
