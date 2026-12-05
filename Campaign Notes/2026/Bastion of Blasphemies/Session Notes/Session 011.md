@@ -14,4 +14,6 @@
 	- Cold Iron Longsword <- Put runes in from +1 Ghost Touch Longsword
 - We begin to explore the castle's (ramparts)
 	- Covered in vines, but they only drape down towards the inside of the castle walls
-	- Spooky armored skeleton on north-eastern 
+	- Spooky armored skeleton on north-eastern
+	- Vines seemed to be alive and slightly sentient
+	- Dmitri "casts" fireball (Necklace of Fireball: 1 6d6 fire, 1 4d6 fire)
