@@ -46,3 +46,4 @@
 	- We share some of the information with him
 	- _Slaps door to church._ This bad boy can fit so many curses in it -Lucenaro
 	- There is a magic item in the pond near the church, but  weird heart shaped creature in it
+		- Heart with crab legs
