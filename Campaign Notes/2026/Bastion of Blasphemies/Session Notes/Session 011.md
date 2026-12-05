@@ -25,3 +25,5 @@
 - We head west from the rampart to what looks like the top of the Northern Gate House
 	- Long table inside surrounded by chairs
 	- Carrier pigeon roost above here, no pigeons at the moment
+	- Found a letter in the writing desk here
+		- a partially scribbled note that reads, “Under attack. Monsters everywhere. Lord Arudora has sent runners but not sure help will arrive in time. Will try to—” before bloodstains obscure the rest of the unfinished cry for aid
