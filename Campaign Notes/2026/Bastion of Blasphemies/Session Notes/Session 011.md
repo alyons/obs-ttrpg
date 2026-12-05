@@ -41,4 +41,4 @@
 	- This place is more wrong than right
 	- The spiders know things about the castle
 	- Viera and Bane put on a wonderful performance for the spiders
-	- 
+	- A painting we are given by the spiders shows Viera a scene of yearning
