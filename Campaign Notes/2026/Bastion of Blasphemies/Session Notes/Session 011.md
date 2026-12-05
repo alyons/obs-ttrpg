@@ -42,3 +42,7 @@
 	- The spiders know things about the castle
 	- Viera and Bane put on a wonderful performance for the spiders
 	- A painting we are given by the spiders shows Viera a scene of yearning
+- We see Lucenaro to the south
+	- We share some of the information with him
+	- _Slaps door to church._ This bad boy can fit so many curses in it -Lucenaro
+	- There is a magic item in the pond near the church, but  weird heart shaped creature in it
