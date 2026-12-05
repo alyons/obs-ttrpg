@@ -37,4 +37,8 @@
 		- Not mindless nor cruel, simply hungry
 		- Might barter with us for food or items or information against their enemies
 		- Spider Powers, short range teleporting, grapples, super venoms
+	- Ether Spiders seem to be on the up and up and offer some items for the group given the vulnerability Dmitri showed when sharing his fear of spiders
+	- This place is more wrong than right
+	- The spiders know things about the castle
+	- Viera and Bane put on a wonderful performance for the spiders
 	- 
