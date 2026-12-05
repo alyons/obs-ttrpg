@@ -28,3 +28,12 @@
 	- Found a letter in the writing desk here
 		- a partially scribbled note that reads, “Under attack. Monsters everywhere. Lord Arudora has sent runners but not sure help will arrive in time. Will try to—” before bloodstains obscure the rest of the unfinished cry for aid
 - We continue west along the wall and pass under the ghost bridge made of green ethereal light
+	- We see more of the (night gaunts) and decide to go down the stairs
+- We see a long house nearby and decide to enter it
+	- Ethereal spiders that are large and terrifying
+	- Bane speaks spiderese
+	- The spiders got stuck in the castle when it started phasing in and out of existence
+	- Ether Spiders
+		- Not mindless nor cruel, simply hungry
+		- Might barter with us for food or items or information against their enemies
+		- Spider Powers, short range teleporting, grapples, super venoms
