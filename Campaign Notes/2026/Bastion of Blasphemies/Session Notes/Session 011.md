@@ -22,3 +22,6 @@
 		- When the curse took root, the vines engulfed him and killed him
 		- The lingering fear and pain was what drove the area to have the cursed vines
 		- Has +1 Full Plate, we will come back to get it later
+- We head west from the rampart to what looks like the top of the Northern Gate House
+	- Long table inside surrounded by chairs
+	- Carrier pigeon roost above here, no pigeons at the moment
