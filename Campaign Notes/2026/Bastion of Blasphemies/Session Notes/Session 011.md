@@ -37,3 +37,4 @@
 		- Not mindless nor cruel, simply hungry
 		- Might barter with us for food or items or information against their enemies
 		- Spider Powers, short range teleporting, grapples, super venoms
+	- 
