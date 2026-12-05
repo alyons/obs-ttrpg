@@ -47,3 +47,7 @@
 	- _Slaps door to church._ This bad boy can fit so many curses in it -Lucenaro
 	- There is a magic item in the pond near the church, but  weird heart shaped creature in it
 		- Heart with crab legs
+		- There is an item in the pond
+		- We killed them
+		- Cold & Fire resist charms
+	- 
