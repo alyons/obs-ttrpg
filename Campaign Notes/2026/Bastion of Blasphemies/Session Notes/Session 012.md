@@ -20,3 +20,6 @@ game_date: 4726-09-03
 	- We enter the door to the north of the kennel
 - Room north of kennel
 	- Scared man, can't remember his name
+	- Thinks himself to be a groundskeeper
+	- Room has fur rugs, candles deliberately placed around the room
+	- Dmitri figures out that the candles seem to have faces in the flames and there is the faint cry of souls wishing for the sweet release of death
