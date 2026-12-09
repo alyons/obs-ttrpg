@@ -25,3 +25,5 @@ game_date: 4726-09-03
 	- Dmitri figures out that the candles seem to have faces in the flames and there is the faint cry of souls wishing for the sweet release of death
 	- Says he has a way off of the island, and then tries to stab bane
 	- Turns into a weird tendrilly monster holding candles
+		- Can replenish spell slots by sucking souls out of soul candles
+		- Can be grapple
