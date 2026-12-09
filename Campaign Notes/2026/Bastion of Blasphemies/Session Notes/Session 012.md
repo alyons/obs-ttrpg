@@ -23,3 +23,5 @@ game_date: 4726-09-03
 	- Thinks himself to be a groundskeeper
 	- Room has fur rugs, candles deliberately placed around the room
 	- Dmitri figures out that the candles seem to have faces in the flames and there is the faint cry of souls wishing for the sweet release of death
+	- Says he has a way off of the island, and then tries to stab bane
+	- Turns into a weird tendrilly monster holding candles
