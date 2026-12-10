@@ -27,3 +27,5 @@ game_date: 4726-09-03
 	- Turns into a weird tendrilly monster holding candles
 		- Can replenish spell slots by sucking souls out of soul candles
 		- Can be grappled by Bane
+		- He teleports away like a chump
+		- We give chase
