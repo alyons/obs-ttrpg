@@ -26,4 +26,4 @@ game_date: 4726-09-03
 	- Says he has a way off of the island, and then tries to stab bane
 	- Turns into a weird tendrilly monster holding candles
 		- Can replenish spell slots by sucking souls out of soul candles
-		- Can be grapple
+		- Can be grappled by Bane
