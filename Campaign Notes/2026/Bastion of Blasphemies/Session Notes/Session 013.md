@@ -6,3 +6,5 @@
 ### Thursday September 3rd, 4726
 - We ask Ausken about the note in the tower
 	- He doesn't know who is was based on the hand writing
+	- Doesn't seem to have any more information
+	- We help him drag some dead gryndylow
