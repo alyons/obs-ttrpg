@@ -10,7 +10,11 @@
 	- We help him drag some dead gryndylow
 - We speak with Esmira about the Ether spiders and the painting
 	- Esmira guesses that the painting might be from a gallery
-	- List of Arudoras
-		- Ralts
-		- Asuradora
-		- Genivier
+	- Esmira knows all of the Arudoras save the missing one
+		- Raudltz 
+		- Alisendra
+		- Jinnivere
+		- Ryhasphinea
+		- Irrokcis
+		- Dazerien
+		- Augsten
