@@ -11,10 +11,11 @@
 - We speak with Esmira about the Ether spiders and the painting
 	- Esmira guesses that the painting might be from a gallery
 	- Esmira knows all of the Arudoras save the missing one
-		- Raudltz 
-		- Alisendra
-		- Jinnivere
+		- Raudltz - Head of the Family
+		- Alisendra - Matriarch, married to Raudltz
+		- Jinnivere - Eldest of the sy 
 		- Ryhasphinea
+		- ???
 		- Irrokcis
 		- Dazerien
 		- Augsten
