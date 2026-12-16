@@ -12,10 +12,10 @@
 	- Esmira guesses that the painting might be from a gallery
 	- Esmira knows all of the Arudoras save the missing one
 		- Raudltz - Head of the Family
-		- Alisendra - Matriarch, married to Raudltz
-		- Jinnivere - Eldest of the sy 
-		- Ryhasphinea
+		- Alisendra - Matriarch, married to Raudltz, curse took hold in 4213, disappeared 
+		- Jinnivere - Eldest of the siblings 
+		- Ryhasphinea - Elder sister of Raudltz
 		- ???
-		- Irrokcis
-		- Dazerien
-		- Augsten
+		- Irrokcis - Grandfather, died before curse took place
+		- Dazerien - ???
+		- Augsten - ???
