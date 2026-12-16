@@ -29,3 +29,5 @@ game_date: 4726-09-03
 		- Can be grappled by Bane
 		- He teleports away like a chump
 		- We give chase
+		- We kill him along with all the fucking adds he pulled
+		- We return to the village to level
