@@ -8,3 +8,9 @@
 	- He doesn't know who is was based on the hand writing
 	- Doesn't seem to have any more information
 	- We help him drag some dead gryndylow
+- We speak with Esmira about the Ether spiders and the painting
+	- Esmira guesses that the painting might be from a gallery
+	- List of Arudoras
+		- Ralts
+		- Asuradora
+		- Genivier
