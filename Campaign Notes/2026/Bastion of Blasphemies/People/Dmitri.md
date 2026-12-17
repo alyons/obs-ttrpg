@@ -1,4 +1,4 @@
-[Character Sheet](https://pathbuilder2e.com/app.html?v=109g)
+t[Character Sheet](https://pathbuilder2e.com/app.html?v=109g)
 [Bastion of Blasphemies - Player Guide](https://downloads.paizo.com/BastionOfBlasphemies_PlayersGuide.pdf)
 [World Map](https://map.pathfinderwiki.com/#location=10.33/47.4324/-4.9288)
 # D'mitri
