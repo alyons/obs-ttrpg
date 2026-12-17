@@ -20,4 +20,5 @@
 		- Dazerien - ???
 		- Augsten - ???
 - We speak to Ilana about recurring potions
-	- If we gather certain materials
+	- If we gather certain materials (i.e. gold) she can set up to make a potion that is temporary
+	- Healing Potion (Moderate) - 450g for 1 per day forever
