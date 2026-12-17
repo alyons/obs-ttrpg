@@ -46,4 +46,5 @@
 		- Covered in puss
 		- Probably good at grabbing things
 		- Undead
-- Upon 
+- Upon checking on the dummies, Jagr find some initials carved into the dummies
+	- AD & YM
