@@ -56,3 +56,4 @@
 	- They rise to their feet and they begin to slaughter each other
 	- Clickety clackety we are about to be attackitied
 	- Phantom Knights
+	- This room seems to be another marshalling hall
