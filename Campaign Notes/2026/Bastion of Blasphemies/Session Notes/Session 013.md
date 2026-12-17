@@ -57,4 +57,5 @@
 	- Clickety clackety we are about to be attackitied
 	- Phantom Knights
 	- This room seems to be another marshalling hall
-- We see 
+- We see a room just to the south east of the long hall
+	- A few tables and the like
