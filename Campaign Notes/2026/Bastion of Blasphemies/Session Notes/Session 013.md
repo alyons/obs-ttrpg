@@ -51,4 +51,8 @@
 - We find a signet ring on one of the giant hands
 	- Bane is able to determine that the Signet is a badge of office for the country of Perino
 	- We should show this ring to Esmira
-- We enter a long house on the Eastern side of the 
+- We enter a long house on the Eastern side of the Courtyard
+	- A dozen ghostly guards manifest screaming in panic
+	- They rise to their feet and they begin to slaughter each other
+	- Clickety clackety we are about to be attackitied
+	- Phantom Knights
