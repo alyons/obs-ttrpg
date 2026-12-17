@@ -46,3 +46,4 @@
 		- Covered in puss
 		- Probably good at grabbing things
 		- Undead
+- Upon 
