@@ -37,3 +37,6 @@
 		- Dmitri will pick it up (if we are in town)
 ### Friday September 4th, 4726
 - We re-enter the castle
+- We decide to head clockwise, following the outer wall from the inside
+- We come to a long house with a door at the southern end of it as well as some training dummies outside of the door in a small alcove
+- 
