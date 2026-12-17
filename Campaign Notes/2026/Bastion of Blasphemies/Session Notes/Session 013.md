@@ -22,3 +22,4 @@
 - We speak to Ilana about recurring potions
 	- If we gather certain materials (i.e. gold) she can set up to make a potion that is temporary
 	- Healing Potion (Moderate) - 450g for 1 per day forever
+	- We pay 10g to have Ilana move the runes into the Cold Iron Longsword
