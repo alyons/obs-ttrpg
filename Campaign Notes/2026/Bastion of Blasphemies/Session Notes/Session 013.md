@@ -16,6 +16,7 @@
 		- Jinnivere - Eldest of the siblings 
 		- Ryhasphinea - Elder sister of Raudltz
 		- ???
-		- Irrokcis - Grandfather, died before curse took place
+		- Irrokcis - Grandfather of Raudltz, supposedly died of a mysterious illness in 4189 but confirmations of his death were never made public
 		- Dazerien - ???
 		- Augsten - ???
+- 
