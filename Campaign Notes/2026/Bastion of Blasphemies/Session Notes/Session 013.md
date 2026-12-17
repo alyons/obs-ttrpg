@@ -21,9 +21,11 @@
 		- Augsten - ???
 - We speak to Ilana about recurring potions
 	- If we gather certain materials (i.e. gold) she can set up to make a potion that is temporary
-	- Healing Potion (Moderate) - 450g for 1 per day forever
-	- Healing Potion (Lesser) - 140g
-	- Elixir of Life (Lesser) - 330g
+	- Working to set up Garden of Wonder
+		- Potion we get lasts for one day (or one long rest)
+		- Healing Potion (Moderate) - 450g for 1 per day forever
+		- Healing Potion (Lesser) - 140g
+		- Elixir of Life (Lesser) - 330g
 	- We pay 16g to have Ilana move runes into the Cold Iron Longsword
 		- Remove Striking from Warhammer
 		- Remove Ghost Touch from Longsword
