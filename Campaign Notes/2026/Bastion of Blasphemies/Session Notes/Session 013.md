@@ -34,3 +34,4 @@
 		- We rename it to `The Gronkler`
 	- We sell all of our treasure and extra items to gather enough gold to have Ilana start setting up the Garden of Wonder
 		- We will gain one temporary Healing Potion (Moderate) per day
+		- Dmitri will pick it up (if we are in town)
