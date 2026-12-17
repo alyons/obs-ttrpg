@@ -39,4 +39,10 @@
 - We re-enter the castle
 - We decide to head clockwise, following the outer wall from the inside
 - We come to a long house with a door at the southern end of it as well as some training dummies outside of the door in a small alcove
-- 
+- As Jagr rounds the building, he finds a giant hand
+	- Jagr - Exploit Vulnerability
+		- Best save: Fortitude
+		- Worst Save: Will
+		- Covered in puss
+		- Probably good at grabbing things
+		- Undead
