@@ -19,4 +19,5 @@
 		- Irrokcis - Grandfather of Raudltz, supposedly died of a mysterious illness in 4189 but confirmations of his death were never made public
 		- Dazerien - ???
 		- Augsten - ???
-- 
+- We speak to Ilana about recurring potions
+	- If we gather certain materials
