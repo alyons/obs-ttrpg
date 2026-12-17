@@ -48,3 +48,7 @@
 		- Undead
 - Upon checking on the dummies, Jagr find some initials carved into the dummies
 	- AD & YM
+- We find a signet ring on one of the giant hands
+	- Bane is able to determine that the Signet is a badge of office for the country of Perino
+	- We should show this ring to Esmira
+- We enter a long house on the Eastern side of the 
