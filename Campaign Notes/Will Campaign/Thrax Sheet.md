@@ -1,13 +1,13 @@
 ---
-level: "1"
+level: "3"
 proficiency_bonus: "2"
 ---
 ```healthpoints
 state_key: thrax_hp
-health: 
+health: 24
 hitdice:
   dice: d8
-  value: 1
+  value: 3
 ```
 
 ```ability
