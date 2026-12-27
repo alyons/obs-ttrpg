@@ -21,7 +21,11 @@ Family drama: they were sick of working as a day laborer and found being an assa
 	- Will take charge when necessary
 	- Goal-oriented, but will meticulously plan due to wanting to make sure the goal is reached
 	- Very much would prefer being in the back, but knows that others can be trusted less when ego or whimsy are at play
-
+# Physical Description
+- 5'6"
+- 175 lbs
+- Scale colors: Black
+- Eyes: Green
 # Build
 
 **Class:** Rogue
