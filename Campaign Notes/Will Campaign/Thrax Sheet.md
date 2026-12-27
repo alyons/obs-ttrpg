@@ -1,0 +1,33 @@
+---
+level: "1"
+proficiency_bonus: "2"
+---
+```healthpoints
+state_key: thrax_hp
+health: 
+hitdice:
+  dice: d8
+  value: 1
+```
+
+```ability
+abilities:
+  strength: 12
+  dexterity: 17
+  constitution: 14
+  intelligence: 14
+  wisdom: 10
+  charisma: 8
+
+proficiencies:
+  - dexterity
+  - intelligence
+```
+
+```event-btns
+items:
+  - name: Short Rest
+    value: short-rest
+  - name: Long Rest
+    value: long-rest
+```
