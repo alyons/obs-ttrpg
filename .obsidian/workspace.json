@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign Notes/Will Campaign/Thrax Sheet.md",
+                "file": "Campaign Notes/Will Campaign/Extra Mechanics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Thrax Sheet"
+              "title": "Extra Mechanics"
             }
           }
         ]
@@ -190,8 +190,8 @@
   },
   "active": "11946d5e58be7395",
   "lastOpenFiles": [
-    "Campaign Notes/Will Campaign/Places.md",
     "Campaign Notes/Will Campaign/Thrax Sheet.md",
+    "Campaign Notes/Will Campaign/Places.md",
     "Campaign Notes/Will Campaign/Party.md",
     "Campaign Notes/Will Campaign/Factions.md",
     "Campaign Notes/Will Campaign/World.md",
