@@ -31,3 +31,17 @@ items:
   - name: Long Rest
     value: long-rest
 ```
+
+```skills
+proficiencies:
+  - acrobatics
+  - deception
+  - investigation
+  - perception
+  - sleight of hand
+  - stealth
+
+expertise:
+  - sleight of hand
+  - stealth
+```
