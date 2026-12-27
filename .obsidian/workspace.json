@@ -103,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "e5c7fd7ad1e4f8c1",
@@ -189,10 +188,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ca7a334e96a3b96f",
+  "active": "11946d5e58be7395",
   "lastOpenFiles": [
-    "Dungeons & Dragons 5th/Campaigns/Iron Kingdoms - 2022/Vel.md",
     "Dungeons & Dragons 5th/Campaigns/Will Campaign/Thrax.md",
+    "Dungeons & Dragons 5th/Campaigns/Iron Kingdoms - 2022/Vel.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 010.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 013.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 012.md",
