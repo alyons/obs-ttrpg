@@ -11,10 +11,14 @@
             "id": "ea34a8bf245e719e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/Will Campaign/Extra Mechanics.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Extra Mechanics"
             }
           }
         ]
