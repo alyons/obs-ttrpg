@@ -4,41 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8a35ecf6be114585",
+        "id": "dbe2d9a021cbba4e",
         "type": "tabs",
         "children": [
           {
-            "id": "11946d5e58be7395",
+            "id": "ea34a8bf245e719e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign Notes/Will Campaign/Extra Mechanics.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Extra Mechanics"
-            }
-          }
-        ]
-      },
-      {
-        "id": "d9517ea9b13f74b3",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "ca7a334e96a3b96f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign Notes/Will Campaign/Thrax.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Thrax"
+              "title": "New tab"
             }
           }
         ]
@@ -188,8 +164,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "11946d5e58be7395",
+  "active": "ea34a8bf245e719e",
   "lastOpenFiles": [
+    "Campaign Notes/Will Campaign/Thrax.md",
+    "Campaign Notes/Will Campaign/Extra Mechanics.md",
     "Campaign Notes/Will Campaign/Thrax Sheet.md",
     "Campaign Notes/Will Campaign/Places.md",
     "Campaign Notes/Will Campaign/Party.md",
@@ -201,9 +179,7 @@
     "Campaign Notes/2026/Bastion of Blasphemies/Money Ledger.md",
     "Campaign Notes/Will Campaign/Money Ledger.md",
     "Campaign Notes/Will Campaign/Facts to Share with Party.md",
-    "Campaign Notes/Will Campaign/Extra Mechanics.md",
     "Campaign Notes/Will Campaign/Agenda.md",
-    "Campaign Notes/Will Campaign/Thrax.md",
     "Dungeons & Dragons 5th/Campaigns/Iron Kingdoms - 2022/Vel.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 010.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 013.md",
