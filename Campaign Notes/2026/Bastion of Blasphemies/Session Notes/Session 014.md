@@ -9,4 +9,7 @@
 - We end up on the eastern wall and check out some ivy which is south of where we initially ended up on the wall, but north of where we entered the wall this time
 - The ivy seems mundane, so we decide to head back south and open a door
 - We see a watch post
-	- Skeletons and a
+	- Skeletons and arrow slits
+	- There is a spiral staircase that leads both up and down
+	- We decide to go up to see if there is a vantage point we can access
+	- 
