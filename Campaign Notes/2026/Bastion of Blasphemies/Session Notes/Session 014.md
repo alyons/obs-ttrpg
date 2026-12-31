@@ -27,4 +27,9 @@
 		- They could be protecting art gallery
 - After retreating back to the watch post, we spend 40 minutes healing and refocusing
 	- We decide to continue south
-- Further south
+- Further south we notice a hedge maze that we could enter from a stairwell that leads down in the courtyard
+- We round the corner on the south east  corner around the hedge maze portion of the courtyard wall
+- We turn west, and follow along the ivy covered wall
+- Enter the southern gate watch
+	- Room in ruins
+	- Gargoyles
