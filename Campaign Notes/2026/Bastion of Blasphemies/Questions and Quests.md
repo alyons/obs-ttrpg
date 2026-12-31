@@ -3,7 +3,8 @@
 - [ ] Escape Castle Arudora
 - [ ] Cleanse the curse afflicting Castle Arudora
 - [ ] Return items to the Art Gallery
-	- [ ] Returned painting found in 
+	- [ ] Returned painting found in storeroom
+	- [ ] Returned polearm flag found in marshal hall
 
 # Questions
 - [ ] What is the curse plaguing Castle Arudora?
