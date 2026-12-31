@@ -86,3 +86,9 @@
 			- "His moonlight Tarn (Minilee Dreelish, 4213 AR)"
 		- Ilves Mondain - trade art for potential knowledge of castle
 		- Allowing us to enter gallery
+		- Return the polearm flag
+			- "Glaive flag from Shining Crusade circa 3801 AR"
+		- Gloves were made by Minilee
+		- Ilves has traveled a lot of the castle
+			- In the north east, there are stairs that lead to Agustus Arudora
+			- The 

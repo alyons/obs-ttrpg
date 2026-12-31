@@ -115,8 +115,26 @@
                   "icon": "lucide-file",
                   "title": "Agenda"
                 }
+              },
+              {
+                "id": "64bb9ab0fb3265a0",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
+                  },
+                  "icon": "lucide-file",
+                  "title": "Questions and Quests"
+                }
               }
-            ]
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "horizontal"
@@ -268,9 +286,10 @@
   },
   "active": "4b6b83661b29a646",
   "lastOpenFiles": [
+    "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 014.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 011.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 012.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 014.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 013.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 007.md",
@@ -294,7 +313,6 @@
     "Campaign Notes/2026/Bastion of Blasphemies/Facts to Share with Party.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 006.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 009.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 008.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Places",
     "Campaign Notes/2026/Bastion of Blasphemies/People",
     "Campaign Notes/2026/Bastion of Blasphemies/Factions",

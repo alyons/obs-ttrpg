@@ -2,6 +2,8 @@
 - [ ] Save Florin
 - [ ] Escape Castle Arudora
 - [ ] Cleanse the curse afflicting Castle Arudora
+- [ ] Return items to the Art Gallery
+	- [ ] Returned painting found in 
 
 # Questions
 - [ ] What is the curse plaguing Castle Arudora?
