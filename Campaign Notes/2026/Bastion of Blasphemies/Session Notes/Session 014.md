@@ -79,6 +79,7 @@
 				- Admire beautiful art and vistas
 			- Type: Abberation
 			- Level: 10
-			- Neutral to all da
+			- Neutral to all damage types and effects
 		- Asks for who Minilee (?) is
-		- 
+		- Blood painter takes the painting and puts it up on display
+			- Placard: Painting of a Beautiful Man
