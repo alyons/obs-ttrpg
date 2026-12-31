@@ -33,3 +33,7 @@
 - Enter the southern gate watch
 	- Room in ruins
 	- Gargoyles
+	- One of the gargoyles speaks to Dmitri
+	- Asks a favor of us
+		- They don't like stupid wall creatures
+		- Asked to kill them for the 'singular' gargoyle
