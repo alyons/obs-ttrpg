@@ -73,3 +73,6 @@
 		- Basq & visitors library & gallery between and a few parlors
 	- We travel through the door to the northwest leading to the southern hallway
 	- We enter a room on the eastern side of the hallway, the art gallery
+		- Weird art gallery keeper with many arms, eyes on his hands, has a bag of seeming to be humanoid arms
+		- Asks for who Minilee (?) is
+		- 
