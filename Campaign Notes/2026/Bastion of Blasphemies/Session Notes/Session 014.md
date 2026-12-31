@@ -80,6 +80,8 @@
 			- Type: Abberation
 			- Level: 10
 			- Neutral to all damage types and effects
-		- Asks for who Minilee (?) is
+		- Asks for who Minilee is
 		- Blood painter takes the painting and puts it up on display
 			- Placard: Painting of a Beautiful Man
+			- "His moonlight Tarn (Minilee Dreelish, 4213 AR)"
+		- Ilvismandane - trade art for 
