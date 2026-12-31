@@ -48,4 +48,5 @@
 		- They can easily hide while pretending to be statues
 		- Earth Beasts
 	- We defeat three of the four gargoyles but one gets away
+	- They had nothing on their bodies
 - 
