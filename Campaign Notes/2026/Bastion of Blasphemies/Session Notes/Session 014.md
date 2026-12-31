@@ -49,4 +49,8 @@
 		- Earth Beasts
 	- We defeat three of the four gargoyles but one gets away
 	- They had nothing on their bodies
-- 
+- We head downstairs in the southern gate house
+	- There is a statue of Eragayl Arudora, the founder of house Arudora
+	- Skeleton in chain mail slumped at feet of statue, with its head in his hands
+	- The skeleton is holding parchment
+	- It happened so fast, Lord 
