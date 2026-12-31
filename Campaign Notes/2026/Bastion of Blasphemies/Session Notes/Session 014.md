@@ -15,3 +15,9 @@
 - Upstairs we come into a hall with twelve statues of nobles lining the northern and southern walls, six on each side
 	- Warped artistic versions of various gods
 		- The two west most statues represent Pharasma (north) and Sheylyn (South)
+		- They seem to be bastardizations of their forms
+		- Recall Knowledge with Crafting (Success)
+			- They are level 10
+			- Mindless Constructs (all of the resistances and immunities)
+				- Not resistance to cold, earth, or water magic
+			- Weakest Save: Reflex, Strongest: Fortitude
