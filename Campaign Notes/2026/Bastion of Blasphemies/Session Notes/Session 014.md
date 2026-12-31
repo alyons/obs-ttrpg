@@ -37,3 +37,10 @@
 	- Asks a favor of us
 		- They don't like stupid wall creatures
 		- Asked to kill them for the 'singular' gargoyle
+	- We use a secret passphrase to start combat with the Gargoyles
+	- Gargoyles Recall knowledge (Arcana) Success
+		- Level 4
+		- Immunities: Bleed
+		- Resistant to Physical except Adamantine
+		- Best Save: Fort; Reflex & Will are the same
+		- Movement: Fly speed of 40 ft
