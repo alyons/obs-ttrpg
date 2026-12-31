@@ -44,3 +44,6 @@
 		- Resistant to Physical except Adamantine
 		- Best Save: Fort; Reflex & Will are the same
 		- Movement: Fly speed of 40 ft
+		- They like flying and clawing with their feet
+		- They can easily hide while pretending to be statues
+		- Earth Beasts
