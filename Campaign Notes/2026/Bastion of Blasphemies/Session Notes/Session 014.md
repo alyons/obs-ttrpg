@@ -71,4 +71,5 @@
 	- To the South East - Hedge maze, couples love it, easy to navigate
 	- To North east -> to ball room and southern hall to banquet hall
 		- Basq & visitors library & gallery between and a few parlors
-		- 
+	- We travel through the door to the northwest leading to the southern hallway
+	- We enter a room on the eastern side of the hallway, the art gallery
