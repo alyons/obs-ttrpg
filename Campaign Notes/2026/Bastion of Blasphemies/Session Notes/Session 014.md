@@ -68,4 +68,7 @@
 		- Slayed about 4 different towns (800 civilians)
 	- There is a fishing expedition that meets at 4 am and leaves at 6 am
 	- Jagr asks servitor about 4th empty plinth
-	- 
+	- To the South East - Hedge maze, couples love it, easy to navigate
+	- To North east -> to ball room and southern hall to banquet hall
+		- Basq & visitors library & gallery between and a few parlors
+		- 
