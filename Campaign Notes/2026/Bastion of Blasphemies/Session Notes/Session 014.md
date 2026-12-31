@@ -74,5 +74,11 @@
 	- We travel through the door to the northwest leading to the southern hallway
 	- We enter a room on the eastern side of the hallway, the art gallery
 		- Weird art gallery keeper with many arms, eyes on his hands, has a bag of seeming to be humanoid arms
+			- Blurb: Blood painter; enamored with natural world but not from this world
+				- Arms that act as eye stalks have eyes on their hands
+				- Admire beautiful art and vistas
+			- Type: Abberation
+			- Level: 10
+			- Neutral to all da
 		- Asks for who Minilee (?) is
 		- 
