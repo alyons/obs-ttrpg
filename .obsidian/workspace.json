@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 014.md",
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,123 +21,136 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Session 014"
+              "title": "Agenda"
             }
           }
         ]
       },
       {
-        "id": "c4d39a5a283683ba",
-        "type": "split",
+        "id": "fc66d8d9ca32ab9d",
+        "type": "tabs",
         "children": [
           {
-            "id": "fc66d8d9ca32ab9d",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "d85de5a9642c3c0d",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 013.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null
-                  },
-                  "icon": "lucide-file",
-                  "title": "Session 013"
-                }
+            "id": "24f58cc4bc817e71",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              {
-                "id": "3026448f7eb409f1",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 012.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Session 012"
-                }
-              },
-              {
-                "id": "a58569a759f5cef7",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Extra Mechanics.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Extra Mechanics"
-                }
-              },
-              {
-                "id": "24f58cc4bc817e71",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/People/Dmitri.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Dmitri"
-                }
-              }
-            ]
+              "icon": "lucide-file",
+              "title": "Agenda"
+            }
           },
           {
-            "id": "1df0bfd05ac0e3cb",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "8f162d286bf65e75",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null
-                  },
-                  "icon": "lucide-file",
-                  "title": "Agenda"
-                }
+            "id": "4bb3b41a1bb7233f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Extra Mechanics.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              {
-                "id": "64bb9ab0fb3265a0",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null
-                  },
-                  "icon": "lucide-file",
-                  "title": "Questions and Quests"
-                }
-              }
-            ],
-            "currentTab": 1
+              "icon": "lucide-file",
+              "title": "Extra Mechanics"
+            }
+          },
+          {
+            "id": "3edc38a9373a4a64",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Pantheon.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Pantheon"
+            }
+          },
+          {
+            "id": "e4ddc9cbada957df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Party.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Party"
+            }
+          },
+          {
+            "id": "6413dc37c657a2a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/People.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "People"
+            }
+          },
+          {
+            "id": "e20abdbb66091701",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Questions and Quests"
+            }
+          },
+          {
+            "id": "0bcc2dfbd2dcddbf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaign Notes/2026/Bastion of Blasphemies/Places/Castle Exterior.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Castle Exterior"
+            }
           }
         ],
-        "direction": "horizontal"
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -284,35 +297,35 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "64bb9ab0fb3265a0",
+  "active": "4b6b83661b29a646",
   "lastOpenFiles": [
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 014.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 011.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 012.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 013.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 007.md",
-    "Campaign Notes/Will Campaign/World.md",
-    "Campaign Notes/Will Campaign/Thrax.md",
-    "Campaign Notes/Will Campaign/Thrax Sheet.md",
-    "Campaign Notes/Will Campaign/Questions and Quests.md",
-    "Campaign Notes/Will Campaign/Places.md",
-    "Campaign Notes/Will Campaign/People.md",
-    "Campaign Notes/Will Campaign/Party.md",
-    "Campaign Notes/Will Campaign/Pantheon.md",
-    "Campaign Notes/Will Campaign/Money Ledger.md",
-    "Campaign Notes/Will Campaign/Facts to Share with Party.md",
-    "Campaign Notes/Will Campaign/Factions.md",
-    "Campaign Notes/Will Campaign/Extra Mechanics.md",
-    "Campaign Notes/Will Campaign/Agenda.md",
-    "Campaign Notes/Will Campaign",
-    "Campaign Notes/2026/Bastion of Blasphemies/People/Dmitri.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 012.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 011.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 010.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Extra Mechanics.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Facts to Share with Party.md",
-    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 006.md",
     "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 009.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 008.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 007.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 006.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 005.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 004.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 003.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 002.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Session Notes/Session 001.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Places/Castle Exterior.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Places/Fishing Village.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Factions.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Factions/The Arudoras.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/World.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Questions and Quests.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/People.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Party.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Pantheon.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Extra Mechanics.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/Agenda.md",
+    "Campaign Notes/2026/Bastion of Blasphemies/People/Dmitri.md",
+    "Campaign Notes/Will Campaign",
     "Campaign Notes/2026/Bastion of Blasphemies/Places",
     "Campaign Notes/2026/Bastion of Blasphemies/People",
     "Campaign Notes/2026/Bastion of Blasphemies/Factions",
