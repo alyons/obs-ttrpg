@@ -84,4 +84,5 @@
 		- Blood painter takes the painting and puts it up on display
 			- Placard: Painting of a Beautiful Man
 			- "His moonlight Tarn (Minilee Dreelish, 4213 AR)"
-		- Ilvismandane - trade art for 
+		- Ilves Mondain - trade art for potential knowledge of castle
+		- Allowing us to enter gallery
