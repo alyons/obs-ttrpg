@@ -12,4 +12,6 @@
 	- Skeletons and arrow slits
 	- There is a spiral staircase that leads both up and down
 	- We decide to go up to see if there is a vantage point we can access
-	- 
+- Upstairs we come into a hall with twelve statues of nobles lining the northern and southern walls, six on each side
+	- Warped artistic versions of various gods
+		- The two west most statues represent Pharasma (north) and Sheylyn (South)
