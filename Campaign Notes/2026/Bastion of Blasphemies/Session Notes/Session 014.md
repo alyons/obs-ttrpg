@@ -61,3 +61,5 @@
 	- Northern door has no sign
 	- We go through the Shrine door
 - We end up outside of a collapsed cathedral, the one which we chased the stupid enemies around to kill them all when that one asshole ran away
+- We follow a path west into another room that is north of the guard house, it seems to be a trophy hall
+	- Boar
