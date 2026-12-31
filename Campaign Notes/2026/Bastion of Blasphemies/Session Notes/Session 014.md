@@ -89,6 +89,12 @@
 		- Return the polearm flag
 			- "Glaive flag from Shining Crusade circa 3801 AR"
 		- Gloves were made by Minilee
-		- Ilves has traveled a lot of the castle
-			- In the north east, there are stairs that lead to Agustus Arudora
-			- The 
+		- Ilves has traveled a lot of the castle (traveled to the cellars and to the private hall)
+			- In the north east, there are stairs that lead to Augustus Arudora
+			- The private hall is one floor above us; estemeed nobles and Arudora family rest and reside when they are not in their towers
+			- He would be slain on sight if he traveled to the upper halls
+		- Ilves was not the original curator
+		- Items that evoke a strong emotion
+			- Furry creature (potentially barghest)
+			- There was supposed to be a note in the store room:
+				- Interview spiders to know more for note about Minilee
