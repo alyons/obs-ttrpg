@@ -62,4 +62,10 @@
 	- We go through the Shrine door
 - We end up outside of a collapsed cathedral, the one which we chased the stupid enemies around to kill them all when that one asshole ran away
 - We follow a path west into another room that is north of the guard house, it seems to be a trophy hall
-	- Boar
+	- Giant Boar, Giant Tarantula, 5-Headed Serpent (red & black)
+	- Servitors walking around dusting and sweeping
+	- Red Basalisk Hydra (as told by a servitor)
+		- Slayed about 4 different towns (800 civilians)
+	- There is a fishing expedition that meets at 4 am and leaves at 6 am
+	- Jagr asks servitor about 4th empty plinth
+	- 
