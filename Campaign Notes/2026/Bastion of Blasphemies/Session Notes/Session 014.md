@@ -57,4 +57,7 @@
 	- The wound on the skeleton, seems like he was beheaded
 	- Plaque on statue
 	- North Western door says Shrine
-	- North Easter door says 
+	- North Easter door says Maze
+	- Northern door has no sign
+	- We go through the Shrine door
+- We end up outside of a collapsed cathedral, the one which we chased the stupid enemies around to kill them all when that one asshole ran away
