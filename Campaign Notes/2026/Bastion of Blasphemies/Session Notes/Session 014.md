@@ -21,3 +21,10 @@
 			- Mindless Constructs (all of the resistances and immunities)
 				- Not resistance to cold, earth, or water magic
 			- Weakest Save: Reflex, Strongest: Fortitude
+		- One punches Dmitri and does 26 damage (Hit +5 on a roll of 2)
+		- We decide to skedaddle
+		- We should head back and destroy them for they are clearly dumb
+		- They could be protecting art gallery
+- After retreating back to the watch post, we spend 40 minutes healing and refocusing
+	- We decide to continue south
+- Further south
