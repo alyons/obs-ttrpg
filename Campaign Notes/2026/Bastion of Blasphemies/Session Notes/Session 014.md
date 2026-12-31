@@ -53,4 +53,5 @@
 	- There is a statue of Eragayl Arudora, the founder of house Arudora
 	- Skeleton in chain mail slumped at feet of statue, with its head in his hands
 	- The skeleton is holding parchment
-	- It happened so fast, Lord 
+		- “It happened so fast. Lord Raudltz sent riders out, but I hear not for help. The Arudoras have brought this on us, and I will not give my life to save them from this doom. I will wait for dawn and—”
+	- The wound on the skeleton, seems like he was beheaded
